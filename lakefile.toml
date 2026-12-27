@@ -13,6 +13,8 @@ warn.sorry = true
 warningAsError = true
 weak.linter.flexible = true
 weak.linter.mathlibStandardSet = true
+# Off so that PaperLib also builds against Mathlib 6c9a0a0, whose standard set adds this linter.
+weak.linter.style.numericProjections = false
 weak.linter.sorryStatement = true
 weak.linter.structurePropField = true
 weak.linter.style.header = false
