@@ -26,4 +26,6 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "PaperLib"
-globs = ["PaperLib.*"]
+# By default, build the Latin squares only: they need Mathlib alone. The other files also import Tau
+# Ceti, which this package does not require: a project that imports them requires it itself (README).
+globs = ["PaperLib", "PaperLib.Combinatorics.+"]
